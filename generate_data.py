@@ -29,7 +29,7 @@ def main():
             revenue = round(quantity * unit_price * (1 - discount), 2)
             cost = round(quantity * unit_price * (1 - margin), 2)
             rows.append([f"S{len(rows)+1:04}", date(2025,month,1)+timedelta(days=rng.randrange(28)), rng.choices(regions,[32,23,25,20])[0], category, product, quantity, unit_price, discount, revenue, round(revenue-cost,2)])
-    with Path(__file__).with_name("sales_data.csv").open("w", newline="") as f:
+    with (Path(__file__).parent / "data" / "retail_sales.csv").open("w", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(["OrderID","Date","Region","Category","Product","Quantity","UnitPriceUSD","Discount","RevenueUSD","ProfitUSD"])
         writer.writerows(rows)

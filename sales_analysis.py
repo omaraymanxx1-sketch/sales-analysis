@@ -6,7 +6,7 @@ import matplotlib.ticker as mticker
 
 ROOT = Path(__file__).resolve().parent
 def load_data():
-    df = pd.read_csv(ROOT / "sales_data.csv", parse_dates=["Date"])
+    df = pd.read_csv(ROOT / "data" / "retail_sales.csv", parse_dates=["Date"])
     assert df["OrderID"].is_unique
     assert ((df.Quantity * df.UnitPriceUSD * (1-df.Discount) - df.RevenueUSD).abs() < .01).all()
     return df
@@ -48,7 +48,7 @@ def main():
     horizontal(axes[1,0],region,"Revenue by region","#4779a5")
     horizontal(axes[1,1],products,"Top 5 products by profit","#0c766e")
     fig.text(.045,.025,f"Leading category: {category.idxmax()}  •  Highest-revenue region: {region.idxmax()}  •  Best month: {monthly.idxmax().strftime('%B')}",fontsize=11,color="#475569")
-    fig.savefig(ROOT/"Sales_Dashboard.png",dpi=160,facecolor=fig.get_facecolor())
+    fig.savefig(ROOT/"charts"/"Retail_Sales_Dashboard.png",dpi=160,facecolor=fig.get_facecolor())
     plt.close(fig)
     summary=f"""# Sales analysis results
 - Total revenue: ${rev:,.2f}
