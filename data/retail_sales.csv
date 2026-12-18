@@ -1,0 +1,395 @@
+OrderID,Date,Region,Category,Product,Quantity,UnitPriceUSD,Discount,RevenueUSD,ProfitUSD
+S0001,2025-01-09,North,Electronics,Headphones,1,65,0.15,55.25,11.05
+S0002,2025-01-24,West,Electronics,Monitor,1,180,0.15,153.0,14.4
+S0003,2025-01-02,North,Electronics,Headphones,5,65,0.05,308.75,87.75
+S0004,2025-01-20,North,Furniture,Desk,2,240,0.1,432.0,72.0
+S0005,2025-01-08,South,Furniture,Desk,5,240,0.05,1140.0,240.0
+S0006,2025-01-23,South,Furniture,Chair,1,120,0,120,36.0
+S0007,2025-01-25,South,Furniture,Chair,2,120,0,240,72.0
+S0008,2025-01-12,West,Electronics,Headphones,4,65,0,260,83.2
+S0009,2025-01-15,South,Furniture,Chair,1,120,0.15,102.0,18.0
+S0010,2025-01-10,West,Stationery,Notebook,4,6,0.1,21.6,8.16
+S0011,2025-01-23,North,Furniture,Bookshelf,5,95,0,475,128.25
+S0012,2025-01-28,North,Furniture,Desk,3,240,0,720,180.0
+S0013,2025-01-15,East,Electronics,Headphones,4,65,0,260,83.2
+S0014,2025-01-12,North,Furniture,Bookshelf,2,95,0,190,51.3
+S0015,2025-01-21,North,Furniture,Chair,1,120,0.1,108.0,24.0
+S0016,2025-01-13,North,Furniture,Desk,2,240,0.05,456.0,96.0
+S0017,2025-01-11,West,Stationery,Planner,9,18,0.15,137.7,37.26
+S0018,2025-01-26,North,Electronics,Laptop,2,750,0,1500,270.0
+S0019,2025-01-19,West,Furniture,Chair,1,120,0,120,36.0
+S0020,2025-01-16,South,Furniture,Bookshelf,2,95,0.15,161.5,22.8
+S0021,2025-01-05,North,Stationery,Pen set,6,12,0,72,30.96
+S0022,2025-01-19,South,Stationery,Planner,10,18,0.15,153.0,41.4
+S0023,2025-01-05,South,Stationery,Notebook,13,6,0,78,34.32
+S0024,2025-01-05,East,Electronics,Headphones,1,65,0,65,20.8
+S0025,2025-01-13,East,Stationery,Notebook,4,6,0.05,22.8,9.36
+S0026,2025-02-18,West,Stationery,Pen set,18,12,0,216,92.88
+S0027,2025-02-18,East,Electronics,Laptop,1,750,0.15,637.5,22.5
+S0028,2025-02-14,North,Furniture,Bookshelf,1,95,0,95,25.65
+S0029,2025-02-25,North,Electronics,Laptop,3,750,0.1,2025.0,180.0
+S0030,2025-02-17,East,Electronics,Headphones,3,65,0.15,165.75,33.15
+S0031,2025-02-18,West,Electronics,Monitor,3,180,0,540,124.2
+S0032,2025-02-11,South,Stationery,Planner,2,18,0.1,32.4,10.08
+S0033,2025-02-08,North,Electronics,Headphones,3,65,0,195,62.4
+S0034,2025-02-16,West,Electronics,Headphones,1,65,0.15,55.25,11.05
+S0035,2025-02-22,South,Stationery,Planner,6,18,0,108,41.04
+S0036,2025-02-17,West,Stationery,Planner,7,18,0,126,47.88
+S0037,2025-02-25,East,Stationery,Notebook,8,6,0.1,43.2,16.32
+S0038,2025-02-22,East,Furniture,Desk,3,240,0.05,684.0,144.0
+S0039,2025-02-04,North,Stationery,Pen set,18,12,0.05,205.2,82.08
+S0040,2025-02-19,East,Electronics,Headphones,3,65,0,195,62.4
+S0041,2025-02-23,East,Furniture,Desk,1,240,0,240,60.0
+S0042,2025-02-28,South,Furniture,Desk,1,240,0,240,60.0
+S0043,2025-02-22,South,Stationery,Planner,9,18,0,162,61.56
+S0044,2025-02-19,East,Stationery,Planner,6,18,0.15,91.8,24.84
+S0045,2025-02-07,North,Furniture,Desk,4,240,0.05,912.0,192.0
+S0046,2025-02-14,South,Stationery,Notebook,13,6,0.05,74.1,30.42
+S0047,2025-02-13,East,Electronics,Laptop,1,750,0,750,135.0
+S0048,2025-02-07,South,Electronics,Headphones,2,65,0,130,41.6
+S0049,2025-02-09,South,Electronics,Monitor,4,180,0,720,165.6
+S0050,2025-02-04,North,Electronics,Headphones,4,65,0.1,234.0,57.2
+S0051,2025-02-25,West,Stationery,Planner,2,18,0,36,13.68
+S0052,2025-03-16,North,Electronics,Monitor,4,180,0.05,684.0,129.6
+S0053,2025-03-13,North,Stationery,Notebook,3,6,0,18,7.92
+S0054,2025-03-10,South,Stationery,Notebook,10,6,0.05,57.0,23.4
+S0055,2025-03-07,North,Stationery,Planner,17,18,0,306,116.28
+S0056,2025-03-18,North,Electronics,Laptop,5,750,0.15,3187.5,112.5
+S0057,2025-03-19,South,Furniture,Bookshelf,1,95,0,95,25.65
+S0058,2025-03-17,North,Stationery,Planner,7,18,0,126,47.88
+S0059,2025-03-03,East,Electronics,Monitor,1,180,0.1,162.0,23.4
+S0060,2025-03-19,North,Furniture,Desk,4,240,0,960,240.0
+S0061,2025-03-14,East,Electronics,Laptop,5,750,0,3750,675.0
+S0062,2025-03-07,East,Stationery,Planner,12,18,0,216,82.08
+S0063,2025-03-13,North,Furniture,Bookshelf,2,95,0,190,51.3
+S0064,2025-03-25,West,Furniture,Chair,4,120,0,480,144.0
+S0065,2025-03-19,West,Electronics,Laptop,4,750,0.1,2700.0,240.0
+S0066,2025-03-17,North,Electronics,Headphones,5,65,0,325,104.0
+S0067,2025-03-12,North,Furniture,Bookshelf,1,95,0,95,25.65
+S0068,2025-03-26,East,Stationery,Pen set,11,12,0.1,118.8,43.56
+S0069,2025-03-22,North,Electronics,Laptop,5,750,0,3750,675.0
+S0070,2025-03-04,East,Electronics,Monitor,3,180,0,540,124.2
+S0071,2025-03-20,North,Electronics,Monitor,3,180,0,540,124.2
+S0072,2025-03-21,West,Furniture,Bookshelf,2,95,0.15,161.5,22.8
+S0073,2025-03-28,North,Stationery,Planner,17,18,0,306,116.28
+S0074,2025-03-01,South,Stationery,Notebook,10,6,0,60,26.4
+S0075,2025-03-24,South,Electronics,Monitor,3,180,0,540,124.2
+S0076,2025-03-03,West,Stationery,Notebook,2,6,0,12,5.28
+S0077,2025-03-27,South,Electronics,Monitor,5,180,0,900,207.0
+S0078,2025-03-05,North,Stationery,Planner,6,18,0.05,102.6,35.64
+S0079,2025-04-07,East,Furniture,Bookshelf,1,95,0,95,25.65
+S0080,2025-04-28,South,Electronics,Headphones,3,65,0.1,175.5,42.9
+S0081,2025-04-26,West,Electronics,Monitor,2,180,0,360,82.8
+S0082,2025-04-24,West,Stationery,Notebook,2,6,0,12,5.28
+S0083,2025-04-06,East,Stationery,Notebook,9,6,0,54,23.76
+S0084,2025-04-28,South,Electronics,Headphones,4,65,0,260,83.2
+S0085,2025-04-10,West,Furniture,Desk,4,240,0,960,240.0
+S0086,2025-04-22,North,Furniture,Desk,2,240,0,480,120.0
+S0087,2025-04-25,North,Furniture,Bookshelf,3,95,0,285,76.95
+S0088,2025-04-27,South,Stationery,Planner,14,18,0.15,214.2,57.96
+S0089,2025-04-06,East,Electronics,Laptop,1,750,0,750,135.0
+S0090,2025-04-20,South,Furniture,Chair,1,120,0,120,36.0
+S0091,2025-04-17,North,Furniture,Bookshelf,4,95,0.1,342.0,64.6
+S0092,2025-04-23,South,Furniture,Desk,3,240,0,720,180.0
+S0093,2025-04-14,North,Stationery,Planner,8,18,0,144,54.72
+S0094,2025-04-22,West,Furniture,Bookshelf,5,95,0,475,128.25
+S0095,2025-04-22,South,Furniture,Chair,5,120,0,600,180.0
+S0096,2025-04-05,North,Stationery,Notebook,11,6,0.1,59.4,22.44
+S0097,2025-04-19,North,Stationery,Notebook,7,6,0.1,37.8,14.28
+S0098,2025-04-10,North,Stationery,Planner,2,18,0,36,13.68
+S0099,2025-04-15,East,Furniture,Bookshelf,4,95,0.05,361.0,83.6
+S0100,2025-04-06,East,Stationery,Planner,17,18,0.15,260.1,70.38
+S0101,2025-04-21,East,Furniture,Chair,5,120,0.15,510.0,90.0
+S0102,2025-04-10,North,Electronics,Headphones,2,65,0.15,110.5,22.1
+S0103,2025-04-02,North,Furniture,Desk,2,240,0,480,120.0
+S0104,2025-04-14,West,Stationery,Pen set,4,12,0.05,45.6,18.24
+S0105,2025-04-13,North,Furniture,Desk,4,240,0.05,912.0,192.0
+S0106,2025-04-08,North,Electronics,Laptop,1,750,0.05,712.5,97.5
+S0107,2025-05-18,North,Stationery,Planner,16,18,0,288,109.44
+S0108,2025-05-26,South,Electronics,Headphones,4,65,0,260,83.2
+S0109,2025-05-20,West,Stationery,Planner,12,18,0.05,205.2,71.28
+S0110,2025-05-15,West,Stationery,Planner,15,18,0.1,243.0,75.6
+S0111,2025-05-25,North,Stationery,Pen set,16,12,0,192,82.56
+S0112,2025-05-21,North,Furniture,Chair,5,120,0.05,570.0,150.0
+S0113,2025-05-10,North,Stationery,Pen set,4,12,0.15,40.8,13.44
+S0114,2025-05-03,North,Furniture,Bookshelf,3,95,0.1,256.5,48.45
+S0115,2025-05-05,East,Furniture,Desk,4,240,0.15,816.0,96.0
+S0116,2025-05-11,South,Electronics,Headphones,4,65,0.05,247.0,70.2
+S0117,2025-05-27,South,Stationery,Notebook,3,6,0,18,7.92
+S0118,2025-05-16,North,Electronics,Laptop,5,750,0.05,3562.5,487.5
+S0119,2025-05-28,West,Furniture,Bookshelf,3,95,0.05,270.75,62.7
+S0120,2025-05-08,North,Stationery,Notebook,9,6,0.05,51.3,21.06
+S0121,2025-05-11,East,Stationery,Pen set,2,12,0.05,22.8,9.12
+S0122,2025-05-05,West,Stationery,Notebook,7,6,0.05,39.9,16.38
+S0123,2025-05-19,East,Stationery,Planner,2,18,0.05,34.2,11.88
+S0124,2025-05-14,North,Electronics,Laptop,1,750,0.15,637.5,22.5
+S0125,2025-05-09,South,Stationery,Pen set,7,12,0,84,36.12
+S0126,2025-05-11,East,Furniture,Desk,4,240,0,960,240.0
+S0127,2025-05-09,West,Stationery,Notebook,10,6,0.05,57.0,23.4
+S0128,2025-05-18,North,Stationery,Pen set,2,12,0.15,20.4,6.72
+S0129,2025-05-03,East,Furniture,Bookshelf,2,95,0.15,161.5,22.8
+S0130,2025-05-07,West,Electronics,Laptop,1,750,0,750,135.0
+S0131,2025-05-16,East,Electronics,Monitor,2,180,0,360,82.8
+S0132,2025-05-09,East,Furniture,Desk,4,240,0.15,816.0,96.0
+S0133,2025-05-24,East,Electronics,Monitor,5,180,0.1,810.0,117.0
+S0134,2025-05-19,North,Electronics,Monitor,3,180,0,540,124.2
+S0135,2025-05-13,South,Furniture,Chair,5,120,0.15,510.0,90.0
+S0136,2025-06-23,West,Furniture,Desk,1,240,0.1,216.0,36.0
+S0137,2025-06-25,North,Furniture,Desk,1,240,0.15,204.0,24.0
+S0138,2025-06-12,South,Electronics,Headphones,5,65,0,325,104.0
+S0139,2025-06-21,South,Furniture,Bookshelf,1,95,0.1,85.5,16.15
+S0140,2025-06-14,West,Stationery,Notebook,17,6,0,102,44.88
+S0141,2025-06-06,East,Stationery,Pen set,6,12,0.05,68.4,27.36
+S0142,2025-06-25,South,Furniture,Chair,5,120,0.1,540.0,120.0
+S0143,2025-06-28,North,Stationery,Notebook,10,6,0,60,26.4
+S0144,2025-06-08,East,Electronics,Headphones,3,65,0.05,185.25,52.65
+S0145,2025-06-16,West,Stationery,Notebook,12,6,0,72,31.68
+S0146,2025-06-12,East,Electronics,Monitor,4,180,0,720,165.6
+S0147,2025-06-23,West,Furniture,Bookshelf,3,95,0.1,256.5,48.45
+S0148,2025-06-07,North,Stationery,Planner,2,18,0.1,32.4,10.08
+S0149,2025-06-25,North,Stationery,Notebook,17,6,0.1,91.8,34.68
+S0150,2025-06-26,North,Stationery,Pen set,17,12,0.05,193.8,77.52
+S0151,2025-06-23,North,Furniture,Chair,2,120,0.05,228.0,60.0
+S0152,2025-06-17,South,Furniture,Bookshelf,4,95,0.1,342.0,64.6
+S0153,2025-06-23,South,Stationery,Planner,12,18,0,216,82.08
+S0154,2025-06-04,East,Furniture,Chair,3,120,0,360,108.0
+S0155,2025-06-18,West,Furniture,Bookshelf,1,95,0.15,80.75,11.4
+S0156,2025-06-24,South,Electronics,Monitor,2,180,0,360,82.8
+S0157,2025-06-27,North,Stationery,Planner,11,18,0,198,75.24
+S0158,2025-06-10,North,Furniture,Desk,3,240,0,720,180.0
+S0159,2025-06-02,West,Stationery,Planner,6,18,0,108,41.04
+S0160,2025-06-05,East,Stationery,Planner,11,18,0.15,168.3,45.54
+S0161,2025-06-19,North,Stationery,Pen set,5,12,0,60,25.8
+S0162,2025-06-06,West,Stationery,Pen set,16,12,0,192,82.56
+S0163,2025-06-27,North,Furniture,Chair,4,120,0,480,144.0
+S0164,2025-06-21,East,Stationery,Pen set,4,12,0.1,43.2,15.84
+S0165,2025-06-10,North,Electronics,Monitor,2,180,0.1,324.0,46.8
+S0166,2025-07-25,South,Furniture,Desk,1,240,0.1,216.0,36.0
+S0167,2025-07-15,West,Furniture,Desk,5,240,0.05,1140.0,240.0
+S0168,2025-07-10,East,Furniture,Chair,5,120,0.05,570.0,150.0
+S0169,2025-07-04,West,Electronics,Laptop,5,750,0.15,3187.5,112.5
+S0170,2025-07-22,North,Furniture,Desk,2,240,0,480,120.0
+S0171,2025-07-03,North,Furniture,Desk,2,240,0.1,432.0,72.0
+S0172,2025-07-20,South,Stationery,Notebook,16,6,0.15,81.6,27.84
+S0173,2025-07-23,North,Electronics,Laptop,2,750,0,1500,270.0
+S0174,2025-07-08,West,Stationery,Pen set,4,12,0.15,40.8,13.44
+S0175,2025-07-18,North,Furniture,Desk,4,240,0,960,240.0
+S0176,2025-07-03,North,Electronics,Monitor,3,180,0,540,124.2
+S0177,2025-07-27,East,Furniture,Chair,5,120,0.15,510.0,90.0
+S0178,2025-07-15,East,Furniture,Chair,4,120,0,480,144.0
+S0179,2025-07-18,South,Stationery,Notebook,10,6,0.1,54.0,20.4
+S0180,2025-07-14,East,Electronics,Headphones,5,65,0,325,104.0
+S0181,2025-07-08,West,Furniture,Chair,1,120,0,120,36.0
+S0182,2025-07-02,East,Electronics,Laptop,3,750,0.1,2025.0,180.0
+S0183,2025-07-21,South,Electronics,Monitor,4,180,0.1,648.0,93.6
+S0184,2025-07-14,East,Furniture,Chair,2,120,0.1,216.0,48.0
+S0185,2025-07-12,South,Stationery,Pen set,4,12,0.05,45.6,18.24
+S0186,2025-07-11,South,Furniture,Bookshelf,1,95,0,95,25.65
+S0187,2025-07-13,West,Stationery,Pen set,11,12,0.15,112.2,36.96
+S0188,2025-07-03,North,Stationery,Planner,3,18,0.05,51.3,17.82
+S0189,2025-07-28,South,Furniture,Bookshelf,1,95,0.05,90.25,20.9
+S0190,2025-07-14,North,Electronics,Laptop,5,750,0.05,3562.5,487.5
+S0191,2025-07-25,South,Stationery,Planner,13,18,0.1,210.6,65.52
+S0192,2025-07-09,South,Stationery,Pen set,3,12,0,36,15.48
+S0193,2025-07-16,North,Furniture,Chair,4,120,0.15,408.0,72.0
+S0194,2025-07-18,North,Furniture,Desk,2,240,0,480,120.0
+S0195,2025-07-27,West,Stationery,Notebook,4,6,0,24,10.56
+S0196,2025-07-27,North,Stationery,Pen set,5,12,0.15,51.0,16.8
+S0197,2025-08-09,South,Furniture,Chair,5,120,0.15,510.0,90.0
+S0198,2025-08-15,East,Stationery,Pen set,17,12,0,204,87.72
+S0199,2025-08-17,East,Stationery,Notebook,8,6,0.1,43.2,16.32
+S0200,2025-08-25,East,Electronics,Monitor,1,180,0,180,41.4
+S0201,2025-08-09,West,Stationery,Notebook,12,6,0.1,64.8,24.48
+S0202,2025-08-19,West,Furniture,Chair,3,120,0.1,324.0,72.0
+S0203,2025-08-18,South,Stationery,Pen set,6,12,0.05,68.4,27.36
+S0204,2025-08-13,South,Furniture,Bookshelf,5,95,0.1,427.5,80.75
+S0205,2025-08-08,East,Furniture,Bookshelf,2,95,0.15,161.5,22.8
+S0206,2025-08-11,East,Furniture,Desk,4,240,0,960,240.0
+S0207,2025-08-26,West,Stationery,Notebook,14,6,0.15,71.4,24.36
+S0208,2025-08-05,South,Electronics,Monitor,4,180,0,720,165.6
+S0209,2025-08-04,South,Furniture,Bookshelf,1,95,0.05,90.25,20.9
+S0210,2025-08-05,South,Stationery,Pen set,2,12,0.15,20.4,6.72
+S0211,2025-08-26,West,Electronics,Monitor,1,180,0.05,171.0,32.4
+S0212,2025-08-13,East,Furniture,Bookshelf,5,95,0.15,403.75,57.0
+S0213,2025-08-11,East,Furniture,Bookshelf,5,95,0.05,451.25,104.5
+S0214,2025-08-03,North,Stationery,Pen set,3,12,0.1,32.4,11.88
+S0215,2025-08-03,South,Furniture,Chair,2,120,0.15,204.0,36.0
+S0216,2025-08-06,East,Electronics,Headphones,1,65,0.05,61.75,17.55
+S0217,2025-08-26,North,Electronics,Laptop,1,750,0,750,135.0
+S0218,2025-08-05,North,Furniture,Bookshelf,3,95,0.05,270.75,62.7
+S0219,2025-08-06,North,Stationery,Notebook,7,6,0,42,18.48
+S0220,2025-08-19,North,Stationery,Notebook,9,6,0.05,51.3,21.06
+S0221,2025-08-09,East,Stationery,Pen set,10,12,0.05,114.0,45.6
+S0222,2025-08-18,North,Stationery,Pen set,11,12,0.15,112.2,36.96
+S0223,2025-08-10,East,Stationery,Pen set,13,12,0.1,140.4,51.48
+S0224,2025-08-28,North,Stationery,Notebook,10,6,0.05,57.0,23.4
+S0225,2025-08-08,South,Stationery,Notebook,17,6,0,102,44.88
+S0226,2025-08-23,North,Furniture,Bookshelf,5,95,0,475,128.25
+S0227,2025-08-19,West,Stationery,Notebook,10,6,0,60,26.4
+S0228,2025-08-16,West,Electronics,Laptop,5,750,0.15,3187.5,112.5
+S0229,2025-09-26,South,Furniture,Chair,2,120,0.1,216.0,48.0
+S0230,2025-09-22,East,Furniture,Desk,5,240,0,1200,300.0
+S0231,2025-09-21,North,Electronics,Monitor,1,180,0.15,153.0,14.4
+S0232,2025-09-12,East,Stationery,Pen set,3,12,0.1,32.4,11.88
+S0233,2025-09-24,South,Electronics,Headphones,3,65,0,195,62.4
+S0234,2025-09-12,South,Furniture,Desk,2,240,0.1,432.0,72.0
+S0235,2025-09-27,West,Furniture,Chair,2,120,0,240,72.0
+S0236,2025-09-15,West,Furniture,Chair,3,120,0,360,108.0
+S0237,2025-09-24,East,Electronics,Monitor,2,180,0.15,306.0,28.8
+S0238,2025-09-26,South,Stationery,Notebook,13,6,0,78,34.32
+S0239,2025-09-15,South,Furniture,Chair,5,120,0,600,180.0
+S0240,2025-09-27,East,Furniture,Chair,5,120,0.05,570.0,150.0
+S0241,2025-09-08,South,Furniture,Bookshelf,1,95,0.15,80.75,11.4
+S0242,2025-09-08,East,Stationery,Planner,12,18,0.1,194.4,60.48
+S0243,2025-09-14,North,Stationery,Pen set,11,12,0.15,112.2,36.96
+S0244,2025-09-16,North,Electronics,Laptop,1,750,0,750,135.0
+S0245,2025-09-13,South,Furniture,Desk,5,240,0,1200,300.0
+S0246,2025-09-24,East,Stationery,Planner,15,18,0.1,243.0,75.6
+S0247,2025-09-20,South,Stationery,Notebook,5,6,0.05,28.5,11.7
+S0248,2025-09-12,North,Furniture,Chair,1,120,0.15,102.0,18.0
+S0249,2025-09-04,West,Stationery,Pen set,9,12,0,108,46.44
+S0250,2025-09-12,North,Furniture,Bookshelf,5,95,0.15,403.75,57.0
+S0251,2025-09-28,West,Furniture,Chair,2,120,0,240,72.0
+S0252,2025-09-21,East,Electronics,Headphones,2,65,0.15,110.5,22.1
+S0253,2025-09-08,West,Electronics,Laptop,1,750,0,750,135.0
+S0254,2025-09-07,East,Furniture,Desk,1,240,0.1,216.0,36.0
+S0255,2025-09-26,West,Furniture,Desk,3,240,0,720,180.0
+S0256,2025-09-05,South,Electronics,Laptop,3,750,0,2250,405.0
+S0257,2025-09-28,North,Electronics,Monitor,1,180,0.15,153.0,14.4
+S0258,2025-09-19,South,Electronics,Laptop,3,750,0,2250,405.0
+S0259,2025-09-05,East,Electronics,Monitor,3,180,0,540,124.2
+S0260,2025-09-03,South,Stationery,Planner,5,18,0.15,76.5,20.7
+S0261,2025-09-04,South,Furniture,Bookshelf,5,95,0.1,427.5,80.75
+S0262,2025-10-24,East,Furniture,Desk,5,240,0,1200,300.0
+S0263,2025-10-21,West,Stationery,Planner,11,18,0.05,188.1,65.34
+S0264,2025-10-14,East,Electronics,Laptop,4,750,0.05,2850.0,390.0
+S0265,2025-10-03,South,Stationery,Pen set,16,12,0,192,82.56
+S0266,2025-10-09,East,Electronics,Monitor,1,180,0,180,41.4
+S0267,2025-10-20,South,Stationery,Planner,12,18,0.05,205.2,71.28
+S0268,2025-10-14,North,Stationery,Pen set,18,12,0.1,194.4,71.28
+S0269,2025-10-28,North,Electronics,Headphones,5,65,0.15,276.25,55.25
+S0270,2025-10-11,West,Stationery,Pen set,9,12,0.05,102.6,41.04
+S0271,2025-10-04,North,Stationery,Notebook,15,6,0.15,76.5,26.1
+S0272,2025-10-05,East,Furniture,Bookshelf,3,95,0,285,76.95
+S0273,2025-10-27,North,Stationery,Pen set,4,12,0,48,20.64
+S0274,2025-10-24,South,Stationery,Notebook,5,6,0.15,25.5,8.7
+S0275,2025-10-19,West,Electronics,Monitor,5,180,0,900,207.0
+S0276,2025-10-04,South,Stationery,Planner,12,18,0.15,183.6,49.68
+S0277,2025-10-20,North,Stationery,Notebook,3,6,0,18,7.92
+S0278,2025-10-07,North,Electronics,Headphones,5,65,0.1,292.5,71.5
+S0279,2025-10-12,West,Stationery,Pen set,9,12,0,108,46.44
+S0280,2025-10-19,North,Furniture,Bookshelf,1,95,0,95,25.65
+S0281,2025-10-22,West,Stationery,Notebook,2,6,0.1,10.8,4.08
+S0282,2025-10-09,East,Furniture,Chair,1,120,0,120,36.0
+S0283,2025-10-01,North,Furniture,Chair,3,120,0,360,108.0
+S0284,2025-10-13,North,Electronics,Monitor,5,180,0.15,765.0,72.0
+S0285,2025-10-17,North,Electronics,Laptop,1,750,0.15,637.5,22.5
+S0286,2025-10-06,South,Stationery,Notebook,16,6,0,96,42.24
+S0287,2025-10-03,West,Furniture,Bookshelf,5,95,0.1,427.5,80.75
+S0288,2025-10-02,East,Electronics,Monitor,2,180,0.1,324.0,46.8
+S0289,2025-10-14,South,Furniture,Chair,4,120,0.15,408.0,72.0
+S0290,2025-10-07,East,Stationery,Pen set,15,12,0,180,77.4
+S0291,2025-10-04,North,Electronics,Headphones,3,65,0.05,185.25,52.65
+S0292,2025-10-10,North,Stationery,Pen set,18,12,0.15,183.6,60.48
+S0293,2025-10-07,North,Stationery,Notebook,3,6,0,18,7.92
+S0294,2025-10-10,South,Furniture,Desk,2,240,0,480,120.0
+S0295,2025-10-14,North,Electronics,Laptop,4,750,0.15,2550.0,90.0
+S0296,2025-11-18,West,Stationery,Notebook,9,6,0.1,48.6,18.36
+S0297,2025-11-28,East,Furniture,Bookshelf,1,95,0.05,90.25,20.9
+S0298,2025-11-03,West,Stationery,Notebook,2,6,0.05,11.4,4.68
+S0299,2025-11-21,South,Stationery,Notebook,14,6,0.15,71.4,24.36
+S0300,2025-11-11,North,Electronics,Headphones,4,65,0,260,83.2
+S0301,2025-11-14,West,Stationery,Pen set,13,12,0,156,67.08
+S0302,2025-11-13,South,Furniture,Desk,4,240,0.1,864.0,144.0
+S0303,2025-11-11,North,Stationery,Notebook,11,6,0.15,56.1,19.14
+S0304,2025-11-21,North,Electronics,Monitor,1,180,0.1,162.0,23.4
+S0305,2025-11-12,East,Stationery,Planner,8,18,0,144,54.72
+S0306,2025-11-05,North,Electronics,Monitor,2,180,0,360,82.8
+S0307,2025-11-25,East,Electronics,Monitor,5,180,0,900,207.0
+S0308,2025-11-16,South,Electronics,Headphones,2,65,0.15,110.5,22.1
+S0309,2025-11-11,North,Stationery,Pen set,12,12,0.15,122.4,40.32
+S0310,2025-11-21,North,Electronics,Headphones,4,65,0.05,247.0,70.2
+S0311,2025-11-12,South,Furniture,Chair,5,120,0,600,180.0
+S0312,2025-11-02,North,Furniture,Chair,4,120,0.05,456.0,120.0
+S0313,2025-11-28,West,Furniture,Chair,1,120,0.15,102.0,18.0
+S0314,2025-11-17,South,Electronics,Headphones,5,65,0.1,292.5,71.5
+S0315,2025-11-26,East,Stationery,Planner,3,18,0.05,51.3,17.82
+S0316,2025-11-16,South,Furniture,Desk,3,240,0.1,648.0,108.0
+S0317,2025-11-26,West,Electronics,Laptop,4,750,0,3000,540.0
+S0318,2025-11-21,North,Furniture,Bookshelf,1,95,0.1,85.5,16.15
+S0319,2025-11-17,South,Furniture,Desk,4,240,0.05,912.0,192.0
+S0320,2025-11-10,South,Electronics,Monitor,3,180,0,540,124.2
+S0321,2025-11-26,East,Furniture,Bookshelf,5,95,0,475,128.25
+S0322,2025-11-04,East,Furniture,Bookshelf,1,95,0,95,25.65
+S0323,2025-11-24,West,Stationery,Notebook,11,6,0,66,29.04
+S0324,2025-11-19,East,Electronics,Monitor,3,180,0,540,124.2
+S0325,2025-11-23,East,Furniture,Bookshelf,3,95,0.15,242.25,34.2
+S0326,2025-11-03,North,Electronics,Monitor,5,180,0.15,765.0,72.0
+S0327,2025-11-22,East,Stationery,Notebook,12,6,0,72,31.68
+S0328,2025-11-22,South,Stationery,Planner,4,18,0.15,61.2,16.56
+S0329,2025-11-10,North,Furniture,Bookshelf,1,95,0,95,25.65
+S0330,2025-11-07,North,Furniture,Desk,3,240,0.05,684.0,144.0
+S0331,2025-11-10,West,Electronics,Monitor,2,180,0,360,82.8
+S0332,2025-11-27,East,Electronics,Headphones,5,65,0.1,292.5,71.5
+S0333,2025-11-11,West,Stationery,Planner,3,18,0.15,45.9,12.42
+S0334,2025-11-05,North,Electronics,Monitor,5,180,0.05,855.0,162.0
+S0335,2025-11-14,South,Electronics,Monitor,4,180,0,720,165.6
+S0336,2025-11-10,East,Furniture,Desk,4,240,0.1,864.0,144.0
+S0337,2025-11-08,North,Stationery,Pen set,9,12,0.1,97.2,35.64
+S0338,2025-11-22,West,Stationery,Pen set,8,12,0,96,41.28
+S0339,2025-11-25,South,Stationery,Pen set,16,12,0,192,82.56
+S0340,2025-11-27,North,Stationery,Planner,15,18,0,270,102.6
+S0341,2025-11-21,South,Electronics,Monitor,3,180,0,540,124.2
+S0342,2025-11-23,West,Furniture,Bookshelf,5,95,0,475,128.25
+S0343,2025-11-25,North,Electronics,Headphones,3,65,0,195,62.4
+S0344,2025-11-27,South,Stationery,Pen set,18,12,0,216,92.88
+S0345,2025-12-01,South,Furniture,Desk,4,240,0,960,240.0
+S0346,2025-12-08,South,Stationery,Notebook,18,6,0,108,47.52
+S0347,2025-12-01,North,Electronics,Headphones,3,65,0,195,62.4
+S0348,2025-12-05,North,Electronics,Headphones,3,65,0,195,62.4
+S0349,2025-12-16,South,Stationery,Pen set,6,12,0.15,61.2,20.16
+S0350,2025-12-09,North,Electronics,Laptop,1,750,0,750,135.0
+S0351,2025-12-20,South,Electronics,Monitor,5,180,0.15,765.0,72.0
+S0352,2025-12-10,North,Electronics,Headphones,3,65,0,195,62.4
+S0353,2025-12-26,East,Furniture,Desk,4,240,0.15,816.0,96.0
+S0354,2025-12-20,South,Electronics,Headphones,1,65,0.05,61.75,17.55
+S0355,2025-12-05,North,Stationery,Planner,9,18,0.15,137.7,37.26
+S0356,2025-12-08,East,Electronics,Laptop,5,750,0,3750,675.0
+S0357,2025-12-12,North,Electronics,Monitor,1,180,0.1,162.0,23.4
+S0358,2025-12-18,North,Stationery,Planner,18,18,0.1,291.6,90.72
+S0359,2025-12-13,West,Stationery,Pen set,3,12,0.15,30.6,10.08
+S0360,2025-12-26,North,Furniture,Chair,1,120,0,120,36.0
+S0361,2025-12-24,East,Furniture,Desk,1,240,0.1,216.0,36.0
+S0362,2025-12-18,South,Electronics,Monitor,1,180,0,180,41.4
+S0363,2025-12-16,East,Electronics,Monitor,4,180,0.15,612.0,57.6
+S0364,2025-12-25,West,Electronics,Monitor,1,180,0.15,153.0,14.4
+S0365,2025-12-02,East,Electronics,Laptop,3,750,0,2250,405.0
+S0366,2025-12-17,South,Electronics,Laptop,3,750,0,2250,405.0
+S0367,2025-12-02,East,Stationery,Planner,17,18,0,306,116.28
+S0368,2025-12-28,East,Furniture,Desk,3,240,0,720,180.0
+S0369,2025-12-26,South,Furniture,Bookshelf,3,95,0,285,76.95
+S0370,2025-12-11,West,Stationery,Notebook,16,6,0.05,91.2,37.44
+S0371,2025-12-26,South,Stationery,Pen set,17,12,0,204,87.72
+S0372,2025-12-14,East,Electronics,Headphones,4,65,0,260,83.2
+S0373,2025-12-11,North,Electronics,Monitor,5,180,0,900,207.0
+S0374,2025-12-15,East,Furniture,Bookshelf,3,95,0,285,76.95
+S0375,2025-12-15,South,Stationery,Notebook,7,6,0.15,35.7,12.18
+S0376,2025-12-14,North,Electronics,Laptop,3,750,0.1,2025.0,180.0
+S0377,2025-12-21,South,Electronics,Laptop,1,750,0.15,637.5,22.5
+S0378,2025-12-05,West,Stationery,Planner,7,18,0,126,47.88
+S0379,2025-12-03,North,Stationery,Pen set,3,12,0,36,15.48
+S0380,2025-12-19,North,Furniture,Bookshelf,3,95,0.05,270.75,62.7
+S0381,2025-12-12,South,Electronics,Monitor,4,180,0,720,165.6
+S0382,2025-12-17,South,Electronics,Headphones,5,65,0,325,104.0
+S0383,2025-12-04,North,Furniture,Bookshelf,3,95,0,285,76.95
+S0384,2025-12-13,West,Electronics,Monitor,4,180,0.1,648.0,93.6
+S0385,2025-12-23,South,Electronics,Headphones,3,65,0,195,62.4
+S0386,2025-12-04,North,Furniture,Chair,4,120,0,480,144.0
+S0387,2025-12-23,South,Electronics,Headphones,4,65,0,260,83.2
+S0388,2025-12-12,East,Electronics,Headphones,3,65,0.15,165.75,33.15
+S0389,2025-12-28,North,Stationery,Planner,11,18,0,198,75.24
+S0390,2025-12-08,North,Electronics,Monitor,3,180,0.1,486.0,70.2
+S0391,2025-12-26,South,Furniture,Desk,2,240,0,480,120.0
+S0392,2025-12-12,South,Furniture,Bookshelf,5,95,0.1,427.5,80.75
+S0393,2025-12-03,North,Stationery,Planner,6,18,0.1,97.2,30.24
+S0394,2025-12-14,East,Stationery,Notebook,17,6,0.1,91.8,34.68
